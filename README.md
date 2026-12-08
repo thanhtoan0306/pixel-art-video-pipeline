@@ -2,7 +2,12 @@
 
 Quy trình tự động hóa tạo **video giải thích ngắn dọc 9:16 (`720×1280` • 30fps — chuẩn Reels / Shorts / TikTok)** bằng **HTML5 Canvas**, kết hợp **Isometric Pixel Art 16-bit/32-bit**, **giọng đọc tiếng Việt 100% offline** (**VieNeu-TTS ONNX 48kHz** hoặc **Piper TTS**) có khoảng nghỉ tự nhiên giữa các câu & chuyển cảnh, và kết xuất trực tiếp ra file **`.mp4` (H.264 + AAC)** bằng Playwright + FFmpeg.
 
-![Bộ 8 sprite Isometric Pixel Art 16-bit](assets/sprites/sprite_sheet_preview.png)
+### Phong cách Art chuẩn (Style Reference)
+> Xem chi tiết bảng màu, quy tắc vẽ và prompt mẫu tại **[`STYLE_GUIDE.md`](STYLE_GUIDE.md)** | Ảnh mẫu gốc: **[`STYLE_REFERENCE.png`](STYLE_REFERENCE.png)**
+
+| Ảnh mẫu phong cách gốc (`STYLE_REFERENCE.png`) | Bộ 8 Sprite áp dụng trong video (`assets/sprites/sprite_sheet_preview.png`) |
+| :---: | :---: |
+| <img src="STYLE_REFERENCE.png" width="320" alt="Style Reference" /> | <img src="assets/sprites/sprite_sheet_preview.png" width="460" alt="Generated Sprite Sheet" /> |
 
 ---
 

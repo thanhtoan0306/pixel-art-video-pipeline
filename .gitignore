@@ -1,0 +1,16 @@
+# Exclude large media, model weights (>2MB) & temporary audio caches
+*.mp4
+*.webm
+*.wav
+*.aiff
+*.m4a
+*.onnx
+models/
+assets/voice/
+assets/voice_60s/
+
+# Python & macOS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
